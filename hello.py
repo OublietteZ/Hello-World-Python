@@ -1,0 +1,1 @@
+print("Hello! This is my first GitHub project for COE3200.")
